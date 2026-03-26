@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harshvardhan Shelke | Portfolio</title><style>
+body {
+margin: 0;
+font-family: Arial;
+background: #0f172a;
+color: white;
+}
+
+header {
+text-align: center;
+padding: 30px;
+animation: fadeIn 1s;
+}
+
+nav a {
+margin: 10px;
+text-decoration: none;
+color: white;
+}
+
+section {
+padding: 40px;
+text-align: center;
+}
+
+.card {
+background: #1e293b;
+padding: 20px;
+margin: 10px;
+display: inline-block;
+border-radius: 10px;
+transition: transform 0.3s;
+}
+
+.card:hover {
+transform: scale(1.05);
+}
+
+button {
+padding: 10px 20px;
+border: none;
+cursor: pointer;
+border-radius: 5px;
+margin: 5px;
+background: #38bdf8;
+}
+
+@keyframes fadeIn {
+from {opacity: 0; transform: translateY(20px);} 
+to {opacity: 1; transform: translateY(0);} 
+}
+
+@media(max-width: 600px){
+.card {
+width: 90%;
+}
+}
+</style></head><body><header>
+<h1>Harshvardhan Shelke</h1>
+<p>Blockchain Developer | Web Enthusiast</p>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header><section id="about">
+<h2>About Me</h2>
+<p>I am a Blockchain student passionate about Web3, Solidity, and building real-world projects.</p>
+</section><section id="skills">
+<h2>Skills</h2>
+<div class="card">HTML & CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">Blockchain</div>
+<div class="card">Solidity</div>
+</section><section id="projects">
+<h2>Projects</h2>
+<div class="card">
+<h3>Online Voting System</h3>
+<p>Secure voting using blockchain.</p>
+</div>
+</section><section>
+<h2>Resume</h2>
+<a href="#" download>
+<button>Download Resume</button>
+</a>
+</section><section id="contact">
+<h2>Contact Me</h2>
+<p>
+<a href="https://www.linkedin.com/in/harshwardhan-shelke-583440396?utm_source=share_via&utm_content=profile&utm_medium=member_android"target="_blank">
+<button>linkedin</button>
+</a>
+</p>
+
+<form onsubmit="sendMessage(event)">
+<input type="text" placeholder="Your Name" required><br><br>
+<input type="email" placeholder="Your Email" required><br><br>
+<textarea placeholder="Message" required></textarea><br><br>
+<button type="submit">Send</button>
+</form>
+</section><footer>
+<p>2026 Harshvardhan Shelke</p>
+</footer><script>
+function sendMessage(e) {
+e.preventDefault();
+alert("Message sent successfully!");
+}
+</script></body>
+</html>
